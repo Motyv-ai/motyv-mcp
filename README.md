@@ -1,7 +1,5 @@
 # Motyv MCP server: Ukrainian court decisions and legislation
 
-[![Motyv MCP connector](https://glama.ai/mcp/connectors/ai.motyv/motyv/badges/score.svg)](https://glama.ai/mcp/connectors/ai.motyv/motyv)
-
 Motyv is a remote MCP server for Ukrainian law. It connects Claude, ChatGPT, Codex, Cursor and other MCP clients to Supreme Court positions with verbatim quotes, decisions of all Ukrainian courts from the state register (EDRSR, ЄДРСР), legislation from the Verkhovna Rada database (zakon.rada.gov.ua), judge statistics and company checks. You can ask in English or Ukrainian.
 
 ```
